@@ -1,0 +1,14 @@
+data/
+*.sqlite
+*.sqlite-journal
+*.db
+corpus.txt
+*.corpus.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+
